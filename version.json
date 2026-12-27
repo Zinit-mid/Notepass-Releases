@@ -2,7 +2,7 @@
   "versionCode": 1,
   "versionName": "1.0.0",
   "changelog": "Phiên bản đầu tiên: mã hóa đầu cuối AES-256-GCM, đồng bộ Web PC & Android, vân tay, FLAG_SECURE, tìm kiếm tiếng Việt không dấu và tự động cập nhật.",
-  "downloadUrl": "https://github.com/Zinit-mid/Notepass-Releases/releases/download/v1.0.0/notepass-v1.0.0.apk",
+  "downloadUrl": "https://github.com/Zinit-mid/Notepass-Releases/raw/main/releases/notepass-v1.0.0.apk",
   "sha256": "378e4f3326200a3323dc6098ab567724afa112dd605a05de5ca60a4cbb20ff29",
-  "publishedAt": "2026-12-27T02:26:33Z"
+  "publishedAt": "2026-12-27T02:26:57Z"
 }
