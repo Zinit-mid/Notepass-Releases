@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "changelog": "Thêm mật khẩu lớp 2 khi xem chi tiết tài khoản (có thể tạo/đổi/tắt từ cả Web PC lẫn App Android và đồng bộ trực tuyến); thêm nút '+' tạo danh mục tùy chỉnh ngay trên thanh danh mục và biểu mẫu tài khoản.",
-  "downloadUrl": "https://github.com/Zinit-mid/Notepass-Releases/raw/main/releases/notepass-v1.0.3.apk",
-  "sha256": "ff4ca845ac6c626125e697c406a54b845ca0c918ef665838a3f22554bda20cff",
-  "publishedAt": "2027-01-02T14:16:30Z"
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "changelog": "Sửa triệt để lỗi không tự khóa khi ra màn hình chính / ngủ đông Android: bổ sung bộ đếm phần cứng Android (SystemClock.elapsedRealtime) tại onUserLeaveHint/onStop, watchdog thời gian thực 5 giây chống đóng băng Timer và màn che bảo vệ ngay khi rời app.",
+  "downloadUrl": "https://github.com/Zinit-mid/Notepass-Releases/raw/main/releases/notepass-v1.0.4.apk",
+  "sha256": "f8ac1577fee0ca489cf1916b74b439818c98c97734dd5d08c0df947e2c27589d",
+  "publishedAt": "2027-01-02T14:33:00Z"
 }
