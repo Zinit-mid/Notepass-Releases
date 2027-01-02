@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "changelog": "Sửa lỗi treo 'Đang lưu...' giúp lưu và đóng cửa sổ tức thì; tự khóa sau 1 phút không thao tác và đóng sạch mọi màn hình nhập liệu; làm mới giao diện Bitwarden Material 3 chuẩn ngân hàng kèm tab Tạo mật khẩu.",
-  "downloadUrl": "https://github.com/Zinit-mid/Notepass-Releases/raw/main/releases/notepass-v1.0.2.apk",
-  "sha256": "40eaa1e9e21941373145401fa50b1e19cea4afbd1fb96024594ac32e3f84fb1a",
-  "publishedAt": "2027-01-01T00:36:14Z"
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "changelog": "Thêm mật khẩu lớp 2 khi xem chi tiết tài khoản (có thể tạo/đổi/tắt từ cả Web PC lẫn App Android và đồng bộ trực tuyến); thêm nút '+' tạo danh mục tùy chỉnh ngay trên thanh danh mục và biểu mẫu tài khoản.",
+  "downloadUrl": "https://github.com/Zinit-mid/Notepass-Releases/raw/main/releases/notepass-v1.0.3.apk",
+  "sha256": "ff4ca845ac6c626125e697c406a54b845ca0c918ef665838a3f22554bda20cff",
+  "publishedAt": "2027-01-02T14:16:30Z"
 }
